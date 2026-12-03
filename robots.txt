@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://infoafsmarttech-code.github.io/af-smart-technologies/sitemap.xml
